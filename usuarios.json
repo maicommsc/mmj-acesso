@@ -1,0 +1,9 @@
+{
+  "usuarios": [
+    {
+      "usuario": "teste",
+      "hash": "637f60cf29118f10df2a034b17615e999e3cdd135f1117bc269960c88a9b71f0",
+      "ativo": true
+    }
+  ]
+}
